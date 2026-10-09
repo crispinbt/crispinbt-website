@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "About | SEO Consultant, Swansea",
   description:
-    "SEO consultant with nearly a decade of experience. Former BBC and ITV journalist, based in Swansea and working with businesses across the UK. Technical SEO and content strategy.",
+    "SEO consultant in Swansea with nearly a decade in search, after starting out as a BBC and ITV journalist. Technical SEO and content strategy for UK businesses.",
 };
 
 export default function AboutPage() {

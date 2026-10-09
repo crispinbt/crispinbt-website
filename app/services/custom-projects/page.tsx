@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ServiceLayout } from "@/components/ServiceLayout";
 
 export const metadata: Metadata = {
@@ -16,18 +17,21 @@ export default function CustomProjectsPage() {
     >
       <h2>What it is</h2>
       <p>
-        Custom projects cover anything outside standard audits or retainers.
-        Website builds, migration support, custom dashboards, content
-        projects or ad-hoc consultancy. Day rates apply for flexible,
-        outcome-focused work.
+        Anything that doesn&apos;t fit an audit or a retainer: a website
+        build, migration support, a custom dashboard, a content project or a
+        few days of advice. I quote it by the day or as a fixed scope,
+        whichever suits the job.
       </p>
 
       <h2>Who it&apos;s for</h2>
       <p>
-        Clients with specific needs: a new site, a migration, a custom
-        reporting solution or strategic advice without an ongoing retainer.
-        Agencies needing white-label delivery. One-off or project-based
-        engagements.
+        Businesses with a specific job in mind: a new site, a migration, a
+        reporting tool, or strategic advice without signing up to a
+        retainer. Agencies needing white-label delivery can see the{" "}
+        <Link href="/agency-partners" className="text-[var(--accent)] hover:underline">
+          agency partners
+        </Link>{" "}
+        page.
       </p>
 
       <h2>The process</h2>
@@ -41,12 +45,12 @@ export default function CustomProjectsPage() {
 
       <h2>Deliverables</h2>
       <p>
-        Defined per project. Could include: new website, migration support,
-        custom tooling, consultancy report or strategy document.
+        Agreed per project. That could be a new website, migration support,
+        a custom tool, a consultancy report or a strategy document.
       </p>
 
       <h2>Typical timeline</h2>
-      <p>Defined per project. Day rates: £350–400/day.</p>
+      <p>Agreed per project. Day rates: £350–400/day.</p>
 
       <p className="mt-8 rounded-lg border border-[var(--border)] bg-[var(--primary)]/5 p-4">
         <strong>Need something specific?</strong> Get in touch and I&apos;ll

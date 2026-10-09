@@ -7,7 +7,7 @@ import {
   getCaseStudySlugs,
 } from "@/lib/case-studies";
 import { CTA } from "@/components/CTA";
-import { BreadcrumbSchema } from "@/components/JsonLd";
+import { BreadcrumbSchema, CaseStudySchema } from "@/components/JsonLd";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -44,6 +44,13 @@ export default async function CaseStudyPage({ params }: Props) {
 
   return (
     <article className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
+      <CaseStudySchema
+        headline={cs.frontmatter.title}
+        description={
+          cs.frontmatter.metaDescription ?? cs.frontmatter.challenge
+        }
+        path={`/case-studies/${slug}`}
+      />
       <BreadcrumbSchema
         trail={[
           { name: "Case Studies", path: "/case-studies" },

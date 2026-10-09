@@ -18,13 +18,14 @@ export default function LocalSEOPage() {
       <p>
         Local SEO decides whether you show up in the map pack and the local
         results when someone searches for what you do near them. It covers
-        your Google Business Profiles, the location pages on your site, how
-        consistently your name, address and phone number appear across the
-        web, and the local links and reviews behind each branch.
+        your Google Business Profiles and the location pages on your site.
+        It also covers how consistently your name, address and phone number
+        appear across the web, and the local links and reviews behind each
+        branch.
       </p>
       <p>
         With several locations the problems are usually about consistency.
-        Each profile looks fine on its own, but side by side the categories,
+        Each profile looks fine on its own. Side by side, the categories,
         details and location pages don&apos;t match, and the weaker branches
         quietly drop out of the pack.
       </p>
@@ -65,7 +66,7 @@ export default function LocalSEOPage() {
 
       <h2>Typical timeline</h2>
       <p>
-        The initial audit takes 2–3 weeks, depending on the number of
+        The first audit takes 2–3 weeks, depending on the number of
         locations. Profile and category fixes can move rankings within weeks.
         Reviews, citations and links take months.
       </p>

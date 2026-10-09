@@ -223,8 +223,12 @@ export default function HomePage() {
             How I can help
           </h2>
           <p className="mt-2 text-[var(--muted-foreground)]">
-            From technical audits to ongoing retainers, I offer SEO services that
-            fit your needs.
+            One-off audits, ongoing retainers and the jobs in between. Every
+            price is on the{" "}
+            <Link href="/packages" className="text-[var(--accent)] hover:underline">
+              packages page
+            </Link>
+            .
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (

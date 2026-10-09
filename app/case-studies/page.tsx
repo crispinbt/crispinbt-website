@@ -19,9 +19,8 @@ export default function CaseStudiesPage() {
           Case Studies
         </h1>
         <p className="mt-4 max-w-2xl text-[var(--muted-foreground)]">
-          Real engagements, anonymised to sector and platform. The scale and
-          diagnostic figures below come from crawl outputs, API pulls and verify
-          scripts rather than from memory.
+          Real engagements, anonymised to sector and platform. The figures
+          come from crawl exports, API pulls and verification scripts.
         </p>
       </header>
 

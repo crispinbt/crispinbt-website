@@ -17,7 +17,7 @@ team had produced a 300-row redirect map. We were brought in to QA it, read-only
 days before cutover.
 
 - **278 of 300 map targets returned 404.** Only 22 resolved. The map had been
-  written against a content structure that did not exist on the new site.
+  written against a content structure that didn't exist on the new site.
 - **165 live URLs had no redirect mapped at all**, including an entire `/en-gb/`
   language tree and three core service pages.
 - **283 targets pointed at the www host**, which 301s to non-www, adding a second
@@ -28,13 +28,13 @@ days before cutover.
 
 **Crawl for an authoritative inventory.** Rather than trusting the map's source
 column, we crawled the live site to establish what actually existed: 397 URLs,
-395 returning 200, zero noindex. 137 map sources were not in the sitemap at all.
+395 returning 200, zero noindex. 137 map sources weren't in the sitemap at all.
 
 **Probe every target against the live new site.** Each destination was requested
-and its real status recorded. This is what surfaced the 404s, and it is the step
+and its real status recorded. This is what surfaced the 404s, and it's the step
 that is routinely skipped because the map looks right in a spreadsheet.
 
-**Find the pattern behind the failures.** The 404s were not random. 150 rows
+**Find the pattern behind the failures.** The 404s weren't random. 150 rows
 pointed at a flat `/insights/<slug>` path while the migrated articles actually
 lived at `/insights/blogs/<slug>`. The content had migrated; the map had not. A
 further 157 rows carried a trailing slash that redirected onward, creating
@@ -62,7 +62,7 @@ than being quietly pointed at the homepage.
 
 ## Key insight
 
-A redirect map is a claim about a website that does not exist yet. Until every
-target has been requested against the live build, it is untested. Probing the
+A redirect map is a claim about a website that doesn't exist yet. Until every
+target has been requested against the live build, it's untested. Probing the
 destinations, not reviewing the spreadsheet, is what turned a map that would have
 404'd 93% of its targets into one that shipped clean.

@@ -2,9 +2,9 @@
 title: "Core Web Vitals on a WordPress Build"
 slug: core-web-vitals-wordpress
 clientIndustry: "Local service business · fitness and personal training"
-challenge: "A custom WordPress theme failing Core Web Vitals badly, with a 7.9 second LCP, on a four-hour budget and a live site that could not be rebuilt."
+challenge: "A custom WordPress theme was failing Core Web Vitals badly, with a 7.9 second LCP. The budget was four hours, and the live site couldn't be rebuilt."
 approach: "Four cheap, individually reversible fixes, then a flag-gated live experiment to prove which element was actually the LCP rather than assuming."
-results: "The obvious LCP culprit ruled out by live experiment, the real constraint identified as 156KB of render-blocking JavaScript, and a specific developer brief in place of a vague performance complaint."
+results: "A live test ruled out the obvious LCP culprit. The real constraint was 156KB of render-blocking JavaScript, and the developers got a specific brief instead of a vague complaint."
 timeline: "4-hour fixed budget"
 metaDescription: "A WordPress site with a 7.9 second LCP. A flag-gated live test exonerated the obvious hero image and pointed at 156KB of render-blocking JavaScript."
 ---
@@ -13,14 +13,14 @@ metaDescription: "A WordPress site with a 7.9 second LCP. A flag-gated live test
 
 A WordPress site with a custom theme failing Core Web Vitals badly enough to be a
 ranking and conversion liability, with a small fixed budget and a live site that
-could not be taken down or rebuilt.
+couldn't be taken down or rebuilt.
 
 - **LCP of 7.9 seconds** on the primary landing page, well beyond the 2.5s
   threshold.
 - **Total Blocking Time of 4,790ms**, meaning the page was visually present long
   before it was usable.
 - **CLS of 0.162**, above the 0.1 threshold, from an unsized image.
-- The homepage looked like the same problem but was not, and treating it as one
+- The homepage looked like the same problem but wasn't, and treating it as one
   would have burned the budget on the wrong page.
 
 ## Approach
@@ -34,7 +34,7 @@ in a snippet manager so any one could be reverted independently.
 hero image was the obvious suspect. We tested it with a flag-gated experiment: a
 query parameter that served an eager `<img>` hero, run through PageSpeed against
 the flagged URL only, so the live site was never altered for real visitors. The
-LCP did not move. The hero was exonerated.
+LCP didn't move. The hero was exonerated.
 
 **Follow the evidence to the real constraint.** With the image ruled out, LCP
 tracked time-to-interactive, which pointed at roughly 156KB of render-blocking

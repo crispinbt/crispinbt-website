@@ -37,14 +37,15 @@ export function ServiceLayout({ title, subtitle, path, children }: ServiceLayout
           Ready to get started?
         </h2>
         <p className="mt-2 text-[var(--muted-foreground)]">
-          Book a free consultation or request a custom quote.
+          Tell me about the site and I&apos;ll come back within one working
+          day. Prices are on the packages page.
         </p>
         <div className="mt-6 flex gap-4">
           <CTA href="/contact" variant="primary">
             Enquire now
           </CTA>
-          <CTA href="/contact" variant="secondary">
-            Book consultation
+          <CTA href="/packages" variant="secondary">
+            See packages and pricing
           </CTA>
         </div>
       </footer>

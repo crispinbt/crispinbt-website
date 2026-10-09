@@ -42,7 +42,7 @@ const examples = [
 export const metadata: Metadata = {
   title: "Social Media Management | Swansea & UK",
   description:
-    "Social media management for local businesses, clubs and community organisations. Branded post templates, written content, scheduling and reporting you can show a sponsor or a board. Based in Swansea.",
+    "Social media for local businesses, clubs and community groups: branded templates, written posts, scheduling and sponsor-ready reports. Based in Swansea.",
 };
 
 export default function SocialMediaManagementPage() {

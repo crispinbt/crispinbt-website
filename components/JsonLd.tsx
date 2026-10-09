@@ -157,3 +157,28 @@ export function ServiceSchema({
   };
   return <JsonLdScript schema={schema} />;
 }
+
+/** Article schema for a case study, credited to the Person entity. */
+export function CaseStudySchema({
+  headline,
+  description,
+  path,
+}: {
+  headline: string;
+  description: string;
+  path: string;
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline,
+    description,
+    url: `${SITE}${path}`,
+    mainEntityOfPage: `${SITE}${path}`,
+    inLanguage: "en-GB",
+    author: { "@id": PERSON_ID },
+    publisher: { "@id": BUSINESS_ID },
+    isPartOf: { "@id": WEBSITE_ID },
+  };
+  return <JsonLdScript schema={schema} />;
+}

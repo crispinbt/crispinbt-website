@@ -11,10 +11,10 @@ const steps = [
   {
     title: "Discovery & Audit",
     items: [
-      "Technical health check – site structure, crawlability, Core Web Vitals",
-      "Competitor analysis – where you sit against the sites outranking you",
-      "Keyword gap analysis – opportunities you’re missing",
-      "Content audit – what’s working, what’s not",
+      "Technical health check: site structure, crawlability, Core Web Vitals",
+      "Competitor analysis: where you sit against the sites outranking you",
+      "Keyword gap analysis: opportunities you’re missing",
+      "Content audit: what’s working, what’s not",
     ],
     detail:
       "I start with where you are now. The audit covers technical issues, content gaps and how you compare with competitors, and every finding comes with the data behind it.",
@@ -23,7 +23,7 @@ const steps = [
     title: "Strategy Development",
     items: [
       "Hub-and-spoke content architecture",
-      "Prioritisation (RICE framework – impact vs effort)",
+      "Prioritisation (RICE: impact against effort)",
       "Topical authority mapping",
       "Delivery plan with clear milestones",
     ],
@@ -33,10 +33,10 @@ const steps = [
   {
     title: "Implementation",
     items: [
-      "On-page optimisation – titles, meta, structure, intent alignment",
-      "Technical fixes – indexing, redirects, schema, performance",
-      "Content creation or optimisation – gap-filling, refreshes",
-      "Local SEO – Google Business Profile, citations, reviews",
+      "On-page optimisation: titles, meta, structure, intent alignment",
+      "Technical fixes: indexing, redirects, schema, performance",
+      "Content creation or optimisation: gap-filling, refreshes",
+      "Local SEO: Google Business Profile, citations, reviews",
     ],
     detail:
       "Technical fixes, new content or local work, delivered in short blocks with regular check-ins. I can do it myself or brief your developers and writers.",
@@ -44,19 +44,19 @@ const steps = [
   {
     title: "Authority Building",
     items: [
-      "E-E-A-T signals – expertise, experience, authoritativeness, trust",
-      "Link acquisition – outreach, digital PR, partnerships",
-      "Brand mentions – visibility beyond direct backlinks",
+      "E-E-A-T signals: expertise, experience, authoritativeness, trust",
+      "Link acquisition: outreach, digital PR, partnerships",
+      "Brand mentions: visibility beyond direct backlinks",
     ],
     detail:
-      "This is the slow part. I make sure your content shows real expertise and who’s behind it, and go after links and mentions from sites that are relevant to you.",
+      "This is the slow part. I make sure your content shows real expertise and who’s behind it. Then I go after links and mentions from sites that are relevant to you.",
   },
   {
     title: "Measurement & Iteration",
     items: [
-      "GSC and Analytics tracking – traffic, rankings, conversions",
-      "Monthly reporting – clear metrics and narrative",
-      "Continuous optimisation – re-prioritise based on data",
+      "GSC and Analytics tracking: traffic, rankings, conversions",
+      "Monthly reporting: clear metrics and narrative",
+      "Continuous optimisation: re-prioritise based on data",
     ],
     detail:
       "I track traffic, rankings and enquiries, report in plain English, and change the plan when the results say so. Reports focus on the numbers that affect revenue.",

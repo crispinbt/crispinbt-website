@@ -22,9 +22,9 @@ export default function ContactPage() {
         <h1 className="text-3xl font-bold text-[var(--primary)]">Contact</h1>
         <p className="mt-4 max-w-3xl text-[var(--muted-foreground)]">
           Based in Swansea, South Wales, working with clients across the UK.
-          Get in touch for a free SEO audit or a 30-minute consultation, whether
-          you need a one-off technical audit, an ongoing retainer, or white-label
-          delivery behind your own agency brand.
+          Get in touch for a free SEO audit or a 30-minute call. It might be a
+          one-off technical audit, an ongoing retainer or white-label work
+          under your agency&apos;s name.
         </p>
       </header>
 
