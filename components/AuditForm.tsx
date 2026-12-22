@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 import { EMAIL, TELEPHONE_DISPLAY, TELEPHONE_E164 } from "@/lib/contact";
@@ -209,6 +210,13 @@ export function AuditForm() {
       >
         {sending ? "Sending..." : "Get My Audit"}
       </button>
+      <p className="text-sm text-[var(--muted-foreground)]">
+        I&apos;ll use your details to reply to you. The{" "}
+        <Link href="/privacy" className="text-[var(--accent)] underline underline-offset-4">
+          privacy notice
+        </Link>{" "}
+        explains how they&apos;re handled.
+      </p>
     </form>
   );
 }

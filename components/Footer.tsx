@@ -4,13 +4,14 @@ import { EMAIL, TELEPHONE_DISPLAY, TELEPHONE_E164 } from "@/lib/contact";
 
 const footerLinks = [
   { href: "/services", label: "Services" },
-  { href: "/packages", label: "Packages" },
+  { href: "/packages", label: "Pricing" },
   { href: "/process", label: "Process" },
   { href: "/case-studies", label: "Case Studies" },
-  { href: "/agency-partners", label: "Agency Partners" },
+  { href: "/agency-partners", label: "Agencies" },
   { href: "/about", label: "About" },
   { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
+  { href: "/privacy", label: "Privacy" },
 ];
 
 export function Footer() {

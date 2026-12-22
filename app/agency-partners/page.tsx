@@ -51,7 +51,7 @@ export default function AgencyPartnersPage() {
             Why agencies use me
           </h2>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-[var(--muted-foreground)]">
-            <li>Nearly a decade of SEO experience, without a hire</li>
+            <li>Over 10 years of SEO experience, without a hire</li>
             <li>Technical depth for the audits your team doesn&apos;t do often</li>
             <li>Capacity for busy months and one-off projects</li>
             <li>A published day rate (£350), so you can price your margin</li>

@@ -7,16 +7,15 @@ import { LogoMark } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const navLinks = [
-  { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/packages", label: "Packages" },
-  { href: "/process", label: "Process" },
   { href: "/case-studies", label: "Case Studies" },
-  { href: "/agency-partners", label: "Agency Partners" },
+  { href: "/agency-partners", label: "Agencies" },
+  { href: "/packages", label: "Pricing" },
   { href: "/about", label: "About" },
-  { href: "/gallery", label: "Gallery" },
-  { href: "/contact", label: "Contact" },
 ];
+
+// Only in the menu on smaller screens; on desktop, contact is in the footer.
+const menuOnlyLinks = [{ href: "/contact", label: "Contact" }];
 
 export function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -32,9 +31,9 @@ export function Navigation() {
           <span>Crispin Boden-Tebbutt</span>
         </Link>
 
-        {/* Desktop nav: the full row needs about 1,250px, so it starts at xl */}
-        <div className="hidden items-center gap-6 whitespace-nowrap xl:flex">
-          {navLinks.slice(1).map((link) => (
+        {/* Desktop nav: the full row fits from lg up */}
+        <div className="hidden items-center gap-6 whitespace-nowrap lg:flex">
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -50,7 +49,7 @@ export function Navigation() {
         </div>
 
         {/* Mobile and tablet: the audit button stays visible from sm up */}
-        <div className="flex items-center gap-3 xl:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
         <div className="hidden sm:block">
           <CTA href="/audit" variant="primary">
             Get Free Audit
@@ -91,19 +90,19 @@ export function Navigation() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="border-t border-[var(--border)] px-4 py-4 sm:px-6 xl:hidden">
-          <div className="flex flex-col gap-4">
-            {navLinks.map((link) => (
+        <div className="border-t border-[var(--border)] px-4 py-4 sm:px-6 lg:hidden">
+          <div className="flex flex-col gap-1">
+            {[...navLinks, ...menuOnlyLinks].map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-[var(--muted-foreground)] hover:text-[var(--primary)]"
+                className="py-2 text-base font-medium text-[var(--muted-foreground)] hover:text-[var(--primary)]"
                 onClick={() => setMobileOpen(false)}
               >
                 {link.label}
               </Link>
             ))}
-            <div className="flex items-center gap-2">
+            <div className="mt-3 flex items-center gap-2">
               <ThemeToggle />
               <div className="sm:hidden">
                 <CTA href="/audit" variant="primary">

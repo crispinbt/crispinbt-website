@@ -156,3 +156,36 @@ form textarea {
   background-color: var(--card-bg);
   color: var(--foreground);
 }
+
+/* Redirect map on the homepage. Broken squares are hollow as well as red, so
+   the picture doesn't rely on colour alone. */
+.redirect-map rect {
+  stroke-width: 1;
+  transition: fill 260ms ease-out, stroke 260ms ease-out, opacity 260ms ease-out;
+}
+.redirect-map [data-kind="ok"] { fill: var(--accent); stroke: var(--accent); }
+.redirect-map [data-kind="broken"] { fill: transparent; stroke: var(--error); }
+.redirect-map [data-kind="decision"] { fill: var(--primary); stroke: var(--primary); }
+.redirect-map [data-kind="retired"] { fill: transparent; stroke: var(--muted-foreground); }
+.redirect-map [data-kind="none"] { fill: transparent; stroke: transparent; opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .redirect-map rect { transition: none; }
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.case-study-body a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}

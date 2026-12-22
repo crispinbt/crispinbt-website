@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "About | SEO Consultant, Swansea",
   description:
-    "SEO consultant in Swansea with nearly a decade in search, after starting out as a BBC and ITV journalist. Technical SEO and content strategy for UK businesses.",
+    "SEO consultant in Swansea with over 10 years in search, after starting out as a BBC and ITV journalist. Technical SEO and content strategy for UK businesses.",
 };
 
 export default function AboutPage() {
@@ -34,7 +34,7 @@ export default function AboutPage() {
         <section>
           <p className="leading-relaxed">
             I&apos;m an SEO consultant based in Swansea, South Wales, with
-            nearly a decade in search. I work with businesses across the UK,
+            over 10 years in search. I work with businesses across the UK,
             from startups to household names.
           </p>
         </section>
