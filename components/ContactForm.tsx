@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useForm } from "react-hook-form";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { EMAIL, TELEPHONE_DISPLAY, TELEPHONE_E164 } from "@/lib/contact";
 
 type ContactFormData = {
@@ -19,7 +19,13 @@ export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [failed, setFailed] = useState(false);
   const [sending, setSending] = useState(false);
-  const { register, handleSubmit, formState: { errors } } = useForm<ContactFormData>();
+  const { register, handleSubmit, setValue, formState: { errors } } = useForm<ContactFormData>();
+
+  // Links such as /contact?service=agency-partnership arrive with the service chosen.
+  useEffect(() => {
+    const service = new URLSearchParams(window.location.search).get("service");
+    if (service === "agency-partnership") setValue("service", service);
+  }, [setValue]);
 
   /**
    * Never report success unless the POST actually returned 2xx. The previous
