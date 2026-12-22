@@ -14,7 +14,7 @@ type LogoMarkProps = {
  */
 export function LogoMark({
   className = "size-8",
-  nodeFill = "var(--accent)",
+  nodeFill = "var(--logo-node)",
   decorative = true,
 }: LogoMarkProps) {
   return (

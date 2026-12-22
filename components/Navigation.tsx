@@ -26,14 +26,14 @@ export function Navigation() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-lg font-semibold text-[var(--primary)] hover:text-[var(--primary-light)]"
+          className="flex items-center gap-2.5 whitespace-nowrap text-lg font-semibold text-[var(--primary)] hover:text-[var(--primary-light)]"
         >
           <LogoMark className="size-8 shrink-0" />
           <span>Crispin Boden-Tebbutt</span>
         </Link>
 
-        {/* Desktop nav */}
-        <div className="hidden items-center gap-6 md:flex">
+        {/* Desktop nav: the full row needs about 1,250px, so it starts at xl */}
+        <div className="hidden items-center gap-6 whitespace-nowrap xl:flex">
           {navLinks.slice(1).map((link) => (
             <Link
               key={link.href}
@@ -49,10 +49,16 @@ export function Navigation() {
           </CTA>
         </div>
 
-        {/* Mobile menu button */}
+        {/* Mobile and tablet: the audit button stays visible from sm up */}
+        <div className="flex items-center gap-3 xl:hidden">
+        <div className="hidden sm:block">
+          <CTA href="/audit" variant="primary">
+            Get Free Audit
+          </CTA>
+        </div>
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-md p-2 text-[var(--muted-foreground)] hover:bg-[var(--border)] md:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-[var(--muted-foreground)] hover:bg-[var(--border)]"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-expanded={mobileOpen}
           aria-label="Toggle menu"
@@ -80,11 +86,12 @@ export function Navigation() {
             )}
           </svg>
         </button>
+        </div>
       </nav>
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="border-t border-[var(--border)] px-4 py-4 md:hidden">
+        <div className="border-t border-[var(--border)] px-4 py-4 sm:px-6 xl:hidden">
           <div className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <Link
@@ -98,9 +105,11 @@ export function Navigation() {
             ))}
             <div className="flex items-center gap-2">
               <ThemeToggle />
-              <CTA href="/audit" variant="primary">
-                Get Free Audit
-              </CTA>
+              <div className="sm:hidden">
+                <CTA href="/audit" variant="primary">
+                  Get Free Audit
+                </CTA>
+              </div>
             </div>
           </div>
         </div>

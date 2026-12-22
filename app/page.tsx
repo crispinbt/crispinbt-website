@@ -160,7 +160,7 @@ export default function HomePage() {
 
       {/* Trust signals */}
       <AnimateSection>
-      <section className="relative border-t border-[var(--border)] py-16 bg-mesh bg-grid">
+      <section className="relative border-t border-[var(--border)] py-16 bg-grid">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-center text-sm font-medium text-[var(--muted-foreground)]">
             Trusted by leading UK brands
@@ -299,7 +299,7 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA */}
-      <section className="relative border-t border-[var(--border)] py-16 text-center bg-gradient-to-br from-[var(--accent)]/20 via-[var(--primary)] to-[var(--accent)]/10">
+      <section className="relative border-t border-[var(--border)] py-16 bg-[var(--card-bg)] text-center bg-mesh">
         <div className="mx-auto max-w-2xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-[var(--primary)]">
             Ready to grow your organic traffic?

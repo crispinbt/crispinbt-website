@@ -23,6 +23,26 @@ const challengeOptions = [
   "Other",
 ];
 
+/**
+ * People type "mysite.co.uk", not "https://mysite.co.uk". Accept either and
+ * return the full address, or null if it can't be a public website.
+ */
+function normaliseWebsite(value: string): string | null {
+  const trimmed = value.trim();
+  if (!trimmed || /[\s@]/.test(trimmed)) return null;
+  const withScheme = /^[a-z][a-z\d+.-]*:\/\//i.test(trimmed)
+    ? trimmed
+    : `https://${trimmed}`;
+  try {
+    const url = new URL(withScheme);
+    if (!/^https?:$/.test(url.protocol)) return null;
+    if (!/^[^.]+(\.[^.]+)+$/.test(url.hostname)) return null;
+    return url.href;
+  } catch {
+    return null;
+  }
+}
+
 export function AuditForm() {
   const [submitted, setSubmitted] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -33,7 +53,7 @@ export function AuditForm() {
     if (data.honeypot) return;
     const params: Record<string, string> = {
       "form-name": "free-audit",
-      websiteUrl: data.websiteUrl,
+      websiteUrl: normaliseWebsite(data.websiteUrl) ?? data.websiteUrl,
       challenges: Array.isArray(data.challenges) ? data.challenges.join(", ") : "",
       email: data.email,
       name: data.name,
@@ -84,13 +104,24 @@ export function AuditForm() {
         </label>
         <input
           id="websiteUrl"
-          type="url"
-          placeholder="https://yoursite.com"
-          {...register("websiteUrl", { required: "Website URL is required" })}
+          type="text"
+          inputMode="url"
+          autoComplete="url"
+          autoCapitalize="none"
+          spellCheck={false}
+          placeholder="yoursite.co.uk"
+          aria-invalid={errors.websiteUrl ? true : undefined}
+          aria-describedby={errors.websiteUrl ? "websiteUrl-error" : undefined}
+          {...register("websiteUrl", {
+            required: "Website URL is required",
+            validate: (value) =>
+              normaliseWebsite(value) !== null ||
+              "Enter a website address, like yoursite.co.uk",
+          })}
           className="mt-1 w-full rounded-lg border border-[var(--border)] px-4 py-2 focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.websiteUrl && (
-          <p className="mt-1 text-sm text-red-600">{errors.websiteUrl.message}</p>
+          <p id="websiteUrl-error" className="mt-1 text-sm text-[var(--error)]">{errors.websiteUrl.message}</p>
         )}
       </div>
 
@@ -124,7 +155,7 @@ export function AuditForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] px-4 py-2 focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.name && (
-          <p className="mt-1 text-sm text-red-600">{errors.name.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.name.message}</p>
         )}
       </div>
 
@@ -139,7 +170,7 @@ export function AuditForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] px-4 py-2 focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.email && (
-          <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.email.message}</p>
         )}
       </div>
 
@@ -174,7 +205,7 @@ export function AuditForm() {
       <button
         type="submit"
         disabled={sending}
-        className="w-full rounded-lg bg-[var(--accent)] px-5 py-2.5 font-medium text-white transition-colors hover:bg-[var(--accent-hover)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:ring-offset-2 disabled:opacity-60"
+        className="w-full rounded-lg bg-[var(--accent)] px-5 py-2.5 font-medium text-[var(--accent-foreground)] transition-colors hover:bg-[var(--accent-hover)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:ring-offset-2 disabled:opacity-60"
       >
         {sending ? "Sending..." : "Get My Audit"}
       </button>

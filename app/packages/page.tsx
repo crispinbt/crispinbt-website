@@ -79,7 +79,7 @@ export default function PackagesPage() {
             }`}
           >
             {pkg.highlighted && (
-              <span className="inline-block rounded-full bg-[var(--accent)] px-3 py-1 text-xs font-medium text-white">
+              <span className="inline-block rounded-full bg-[var(--accent)] px-3 py-1 text-xs font-medium text-[var(--accent-foreground)]">
                 Popular
               </span>
             )}

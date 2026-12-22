@@ -90,7 +90,7 @@ export default async function CaseStudyPage({ params }: Props) {
         </div>
       </header>
 
-      <div className="mt-12 prose prose-[var(--primary)] max-w-none [&_h2]:mt-10 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:text-[var(--primary)] [&_p]:text-[var(--muted-foreground)]">
+      <div className="case-study-body mt-12">
         {content}
       </div>
 

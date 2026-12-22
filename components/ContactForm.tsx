@@ -86,7 +86,7 @@ export function ContactForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--card-bg)] px-4 py-2 text-[var(--foreground)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.name && (
-          <p className="mt-1 text-sm text-red-600">{errors.name.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.name.message}</p>
         )}
       </div>
 
@@ -101,7 +101,7 @@ export function ContactForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--card-bg)] px-4 py-2 text-[var(--foreground)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.email && (
-          <p className="mt-1 text-sm text-red-600">{errors.email.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.email.message}</p>
         )}
       </div>
 
@@ -136,7 +136,7 @@ export function ContactForm() {
           <option value="other">Other</option>
         </select>
         {errors.service && (
-          <p className="mt-1 text-sm text-red-600">{errors.service.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.service.message}</p>
         )}
       </div>
 
@@ -151,7 +151,7 @@ export function ContactForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--card-bg)] px-4 py-2 text-[var(--foreground)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         />
         {errors.projectDetails && (
-          <p className="mt-1 text-sm text-red-600">{errors.projectDetails.message}</p>
+          <p className="mt-1 text-sm text-[var(--error)]">{errors.projectDetails.message}</p>
         )}
       </div>
 
