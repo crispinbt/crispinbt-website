@@ -40,6 +40,13 @@ const situations = [
     link: "Technical SEO",
   },
   {
+    need: "AI search names your competitors, not you",
+    work: "I ask it your customers' questions, then find out why you're missing.",
+    price: "£450",
+    href: "/services/ai-search-audit",
+    link: "AI search audit",
+  },
+  {
     need: "You're redesigning or moving domain",
     work: "Redirects planned and tested before launch, then checked after it.",
     price: "£400 a day",

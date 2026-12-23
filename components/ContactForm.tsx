@@ -24,7 +24,7 @@ export function ContactForm() {
   // Links such as /contact?service=agency-partnership arrive with the service chosen.
   useEffect(() => {
     const service = new URLSearchParams(window.location.search).get("service");
-    if (service === "agency-partnership") setValue("service", service);
+    if (service === "agency-partnership" || service === "ai-search-audit") setValue("service", service);
   }, [setValue]);
 
   /**
@@ -134,6 +134,7 @@ export function ContactForm() {
           className="mt-1 w-full rounded-lg border border-[var(--border)] bg-[var(--card-bg)] px-4 py-2 text-[var(--foreground)] focus:border-[var(--accent)] focus:outline-none focus:ring-1 focus:ring-[var(--accent)]"
         >
           <option value="">Select...</option>
+          <option value="ai-search-audit">AI Search Visibility Audit</option>
           <option value="technical-seo">Technical SEO</option>
           <option value="content-strategy">Content Strategy</option>
           <option value="local-seo">Local SEO</option>

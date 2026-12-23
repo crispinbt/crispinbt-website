@@ -114,6 +114,21 @@ export default function PackagesPage() {
         ))}
       </div>
 
+      <div className="mt-16 flex flex-col gap-6 border-y border-[var(--border)] py-8 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <h2 className="text-xl font-bold text-[var(--primary)]">
+            AI search visibility audit: £450
+          </h2>
+          <p className="mt-2 max-w-2xl text-[var(--muted-foreground)]">
+            I ask ChatGPT, Perplexity and Google&apos;s AI Mode what your
+            customers would ask, then tell you who they name and what to fix.
+          </p>
+        </div>
+        <CTA href="/services/ai-search-audit" variant="secondary" className="shrink-0">
+          What the audit covers
+        </CTA>
+      </div>
+
       <div className="mt-16 rounded-xl border border-[var(--border)] bg-[var(--primary)]/5 p-8 text-center">
         <h2 className="text-xl font-bold text-[var(--primary)]">
           Custom projects available

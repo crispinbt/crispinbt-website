@@ -25,6 +25,27 @@ const services = [
     ),
   },
   {
+    title: "AI Search Visibility Audit",
+    description:
+      "Find out whether ChatGPT, Perplexity and Google's AI Mode name you or a competitor, and what to fix first. £450 fixed.",
+    href: "/services/ai-search-audit",
+    icon: (
+      <svg
+        className="size-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M21 21l-5.2-5.2M17 10a7 7 0 11-14 0 7 7 0 0114 0zM7.5 10l2 2 3.5-4"
+        />
+      </svg>
+    ),
+  },
+  {
     title: "Content Strategy",
     description:
       "Content plans built around what your customers search for, organised so each page supports the others.",
