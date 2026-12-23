@@ -165,7 +165,7 @@ export default function ContactPage() {
         <p className="mt-6 max-w-3xl text-[var(--muted-foreground)]">
           Not sure which you need? See{" "}
           <Link href="/packages" className="text-[var(--accent)] hover:underline">
-            packages and pricing
+            pricing page
           </Link>{" "}
           or{" "}
           <Link href="/process" className="text-[var(--accent)] hover:underline">

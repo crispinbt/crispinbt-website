@@ -16,7 +16,7 @@ type ContactFormData = {
 };
 
 /** Services that pages link to with the option already chosen. */
-const LINKED_SERVICES = ["agency-partnership", "ai-search-audit", "site-migration", "technical-seo"];
+const LINKED_SERVICES = ["agency-partnership", "ai-search-audit", "site-migration", "technical-seo", "monthly-seo"];
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -143,6 +143,7 @@ export function ContactForm() {
           <option value="content-strategy">Content Strategy</option>
           <option value="local-seo">Local SEO</option>
           <option value="seo-automation">SEO Automation</option>
+          <option value="monthly-seo">Monthly SEO</option>
           <option value="custom-projects">Custom Projects</option>
           <option value="agency-partnership">Agency Partnership</option>
           <option value="other">Other</option>

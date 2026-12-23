@@ -38,14 +38,14 @@ export function ServiceLayout({ title, subtitle, path, children }: ServiceLayout
         </h2>
         <p className="mt-2 text-[var(--muted-foreground)]">
           Tell me about the site and I&apos;ll come back within one working
-          day. Prices are on the packages page.
+          day. Prices are on the pricing page.
         </p>
         <div className="mt-6 flex gap-4">
           <CTA href="/contact" variant="primary">
             Enquire now
           </CTA>
           <CTA href="/packages" variant="secondary">
-            See packages and pricing
+            See pricing
           </CTA>
         </div>
       </footer>
