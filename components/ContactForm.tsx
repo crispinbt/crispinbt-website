@@ -16,7 +16,7 @@ type ContactFormData = {
 };
 
 /** Services that pages link to with the option already chosen. */
-const LINKED_SERVICES = ["agency-partnership", "ai-search-audit", "site-migration"];
+const LINKED_SERVICES = ["agency-partnership", "ai-search-audit", "site-migration", "technical-seo"];
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
