@@ -50,8 +50,8 @@ const situations = [
     need: "You're redesigning or moving domain",
     work: "Redirects planned and tested before launch, then checked after it.",
     price: "£400 a day",
-    href: "/services/technical-seo",
-    link: "Technical SEO",
+    href: "/services/site-migration",
+    link: "Site migrations",
   },
   {
     need: "You need to know what to publish",

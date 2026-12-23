@@ -29,7 +29,12 @@ export default function TechnicalSEOPage() {
         Sites where traffic has flattened or dropped, pages aren&apos;t
         getting indexed, or a migration is coming up. It matters most on
         e-commerce, SaaS and large content sites, where one template problem
-        repeats across thousands of URLs.
+        repeats across thousands of URLs. If you&apos;re about to move or
+        rebuild, see{" "}
+        <Link href="/services/site-migration" className="text-[var(--accent)] hover:underline">
+          site migrations
+        </Link>
+        .
       </p>
       <p>
         Not sure it&apos;s technical? The{" "}

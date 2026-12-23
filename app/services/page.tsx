@@ -25,6 +25,27 @@ const services = [
     ),
   },
   {
+    title: "Site Migrations",
+    description:
+      "Moving domain, platform or design? I'll map every redirect, test it before launch and check it again once you're live.",
+    href: "/services/site-migration",
+    icon: (
+      <svg
+        className="size-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M4 8h14m0 0l-4-4m4 4l-4 4M20 16H6m0 0l4-4m-4 4l4 4"
+        />
+      </svg>
+    ),
+  },
+  {
     title: "AI Search Visibility Audit",
     description:
       "Find out whether ChatGPT, Perplexity and Google's AI Mode name you or a competitor, and what to fix first. £450 fixed.",

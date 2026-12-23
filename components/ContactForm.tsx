@@ -15,6 +15,9 @@ type ContactFormData = {
   honeypot?: string;
 };
 
+/** Services that pages link to with the option already chosen. */
+const LINKED_SERVICES = ["agency-partnership", "ai-search-audit", "site-migration"];
+
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -24,7 +27,7 @@ export function ContactForm() {
   // Links such as /contact?service=agency-partnership arrive with the service chosen.
   useEffect(() => {
     const service = new URLSearchParams(window.location.search).get("service");
-    if (service === "agency-partnership" || service === "ai-search-audit") setValue("service", service);
+    if (service && LINKED_SERVICES.includes(service)) setValue("service", service);
   }, [setValue]);
 
   /**
@@ -135,6 +138,7 @@ export function ContactForm() {
         >
           <option value="">Select...</option>
           <option value="ai-search-audit">AI Search Visibility Audit</option>
+          <option value="site-migration">Site Migration</option>
           <option value="technical-seo">Technical SEO</option>
           <option value="content-strategy">Content Strategy</option>
           <option value="local-seo">Local SEO</option>

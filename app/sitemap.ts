@@ -37,6 +37,7 @@ const staticRoutes: { path: string; source: string; priority: number }[] = [
   { path: "", source: "app/page.tsx", priority: 1.0 },
   { path: "/services", source: "app/services/page.tsx", priority: 0.9 },
   { path: "/services/technical-seo", source: "app/services/technical-seo/page.tsx", priority: 0.8 },
+  { path: "/services/site-migration", source: "app/services/site-migration/page.tsx", priority: 0.8 },
   { path: "/services/ai-search-audit", source: "app/services/ai-search-audit/page.tsx", priority: 0.8 },
   { path: "/services/content-strategy", source: "app/services/content-strategy/page.tsx", priority: 0.8 },
   { path: "/services/local-seo", source: "app/services/local-seo/page.tsx", priority: 0.8 },
